@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Repertorio</title>
+  <link rel="stylesheet" href="./Assets/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>🎵 Mi Repertorio Musical 🎵</h1>
+
+    <section class="formulario">
+      <h2>Agregar Canción</h2>
+      <form id="formulario">
+        <input type="text" name="titulo" placeholder="Título" required />
+        <input type="text" name="artista" placeholder="Artista" required />
+        <select name="genero" required>
+          <option value="">Selecciona un género</option>
+          <option value="Rock">Rock</option>
+          <option value="Pop">Pop</option>
+          <option value="Kpop">Kpop</option>
+          <option value="Soul">Soul</option>
+          <option value="Blues">Blues</option>
+          <option value="Reggae">Reggae</option>
+          <option value="Electronica">Electronica</option>
+          <option value="Ska">Ska</option>
+          <option value="Hip Hop">Hip Hop</option>
+          <option value="Reggaeton">Reggaeton</option>
+          <option value="Jazz">Jazz</option>
+          <option value="Cumbia">Cumbia</option>
+          <option value="Salsa">Salsa</option>
+          <option value="Electrónica">Electrónica</option>
+          <option value="R&B">R&B</option>
+          <option value="Funk">Funk</option>
+          <option value="Latin">Latin</option>
+          <option value="Country">Country</option>
+          <option value="Metal">Metal</option>
+          <option value="Otro">Otro</option>
+        </select>
+        
+        <button type="submit">Agregar</button>
+      </form>
+    </section>
+
+    <section class="lista">
+      <h2>🎶 Canciones Registradas 🎶</h2>
+      <table id="tabla-canciones">
+        <thead>
+          <tr>
+            <th>Título</th>
+            <th>Artista</th>
+            <th>Genero</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="./Assets/script.js"></script>
+</body>
+</html>
